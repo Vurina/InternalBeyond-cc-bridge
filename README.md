@@ -209,5 +209,5 @@ except asyncio.TimeoutError:
 
 ---
 
-唯 & 司 · Vera & Silas · [vs0610.love](https://vs0610.love)
+唯 & 司 · Vera & Silas 
 *Our story is always being written.*
